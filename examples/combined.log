@@ -1,0 +1,12 @@
+Nov 28 08:12:01 host-a sshd[123]: Failed password for alice from 192.0.2.10 port 40210 ssh2
+Nov 28 08:12:02 host-a sshd[123]: Failed password for alice from 192.0.2.10 port 40211 ssh2
+Nov 28 08:12:03 host-a sshd[123]: Accepted password for alice from 192.0.2.10 port 40212 ssh2
+Nov 28 08:13:10 host-a sudo: bob : TTY=pts/0 ; PWD=/srv ; USER=root ; COMMAND=/usr/bin/id
+Nov 28 02:14:00 host-a sshd[200]: Failed password for carol from 192.0.2.30 port 50000 ssh2
+192.0.2.10 - - [28/Nov/2026:08:15:01 +0000] "GET /index.html HTTP/1.1" 200 512 "-" "probe/1"
+192.0.2.30 - - [28/Nov/2026:08:15:02 +0000] "POST /login HTTP/1.1" 401 128 "-" "probe/1"
+192.0.2.30 - - [28/Nov/2026:08:15:03 +0000] "POST /login HTTP/1.1" 401 128 "-" "probe/1"
+{"timestamp":"2026-11-28T08:20:00Z","actor":"alice","action":"token_issue","source":"192.0.2.10","severity":"info"}
+{"timestamp":"2026-11-28T02:20:01Z","actor":"carol","action":"login_fail","source":"192.0.2.30","severity":"warn"}
+timestamp=2026-11-28T08:30:00Z actor=dave action=config_change source=console severity=notice
+timestamp=2026-11-28T08:30:05Z actor=dave action=config_change source=console severity=notice

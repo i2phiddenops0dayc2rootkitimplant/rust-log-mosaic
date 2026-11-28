@@ -1,0 +1,2 @@
+timestamp=2026-11-28T08:30:00Z actor=dave action=config_change source=console severity=notice
+timestamp=2026-11-28T08:30:05Z actor=dave action=config_change source=console severity=notice

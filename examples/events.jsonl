@@ -1,0 +1,2 @@
+{"timestamp":"2026-11-28T08:20:00Z","actor":"alice","action":"token_issue","source":"192.0.2.10","severity":"info"}
+{"timestamp":"2026-11-28T02:20:01Z","actor":"carol","action":"login_fail","source":"192.0.2.30","severity":"warn"}

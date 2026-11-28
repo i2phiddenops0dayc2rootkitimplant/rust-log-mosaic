@@ -1,0 +1,5 @@
+Nov 28 08:12:01 host-a sshd[123]: Failed password for alice from 192.0.2.10 port 40210 ssh2
+Nov 28 08:12:02 host-a sshd[123]: Failed password for alice from 192.0.2.10 port 40211 ssh2
+Nov 28 08:12:03 host-a sshd[123]: Accepted password for alice from 192.0.2.10 port 40212 ssh2
+Nov 28 08:13:10 host-a sudo: bob : TTY=pts/0 ; PWD=/srv ; USER=root ; COMMAND=/usr/bin/id
+Nov 28 02:14:00 host-a sshd[200]: Failed password for carol from 192.0.2.30 port 50000 ssh2
